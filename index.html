@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oath of Swarajya</title>
+<meta name="claude:search" content="Coming-soon landing page for Oath of Swarajya, a stealth-action game about the Mavalas of the Sahyadri. Dark, moonlit page with the game's logo over a fort gate at night, a short walkthrough video from the build, three design pillars and links to follow the devlog on Instagram, X, YouTube and Reddit.">
+<meta name="description" content="Oath of Swarajya is a story-driven stealth-action game about the people who built Swarajya. In development. Follow the devlog.">
+<meta property="og:title" content="Oath of Swarajya">
+<meta property="og:description" content="A stealth-action game about the Mavalas of the Sahyadri. In development.">
+<meta property="og:image" content="https://oathofswarajya.com/img/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="img/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@300;400;600&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+/* One world: a hill fort after dark. Moonlit stone, one torch. Layout: full-bleed image bands, text in a narrow left-set column. */
+:root{
+  color-scheme:dark;
+  --night:#0b0f1a; --stone:#141a28; --moon:#d5dcec; --dim:#8e98ae; --torch:#e8a24c; --line:rgba(213,220,236,.16);
+  --display:"Marcellus","Cormorant Garamond",Georgia,serif; --body:"Mukta","Noto Sans",system-ui,sans-serif; --marathi:"Tiro Devanagari Marathi","Mukta",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--moon);font:400 18px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--torch);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font:600 13px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--torch)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;isolation:isolate;min-height:min(92vh,860px);display:grid;align-items:end;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 40%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,15,26,.72) 0%,rgba(11,15,26,.12) 34%,rgba(11,15,26,.3) 58%,var(--night) 100%)}
+.hero-top{position:absolute;top:0;left:0;right:0;padding:22px 0}
+.hero-top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.status{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 var(--body);letter-spacing:.2em;text-transform:uppercase}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--torch);box-shadow:0 0 14px 3px rgba(232,162,76,.7);animation:flame 2.6s ease-in-out infinite}
+@keyframes flame{0%,100%{opacity:1;transform:scale(1)}40%{opacity:.62;transform:scale(.82)}70%{opacity:.9;transform:scale(1.08)}}
+.hero-top a{font:400 15px/1 var(--body);text-decoration:none;color:var(--moon);border-bottom:1px solid var(--line);padding-bottom:4px}
+.hero-body{padding:150px 0 56px}
+.logo{width:min(620px,88%);height:auto;filter:drop-shadow(0 8px 30px rgba(0,0,0,.75))}
+.hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pitch{max-width:34ch;font:400 clamp(22px,2.6vw,30px)/1.35 var(--display);margin:26px 0 0}
+.soon{margin:30px 0 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-block;padding:13px 24px;border:1px solid var(--torch);color:var(--night);background:var(--torch);font:600 15px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--torch)}
+.btn.ghost{background:transparent;color:var(--moon);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--moon)}
+</style>
+<header class="hero">
+  <picture>
+    <source media="(max-width:700px)" srcset="img/gate-tall.jpg">
+    <img src="img/gate.jpg" alt="A lone Mavala scout with sword and shield stands before a torch-lit fort gate at night, under a sky of stars.">
+  </picture>
+  <div class="hero-top"><div class="wrap">
+    <span class="status"><i></i>In development</span>
+    <a href="#follow">Follow the devlog</a>
+  </div></div>
+  <div class="hero-body"><div class="wrap">
+    <h1>Oath of Swarajya</h1>
+    <img class="logo" src="img/logo.webp" alt="Oath of Swarajya. स्वराज्याची शपथ" width="1400" height="569">
+    <p class="pitch">A stealth-action game about the people who built Swarajya, and won with the hills, the night and their wits.</p>
+    <div class="soon">
+      <a class="btn" href="#follow">Coming soon. Follow along</a>
+      <a class="btn ghost" href="#build">See the build</a>
+    </div>
+  </div></div>
+</header>
+
+<style>
+.oath{padding:84px 0 30px}
+.oath .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+.oath .mr{font:400 clamp(30px,4.2vw,50px)/1.25 var(--marathi);color:var(--moon);margin:14px 0 0}
+.oath p{margin:0 0 18px;color:var(--dim);max-width:62ch}
+.oath p strong{color:var(--moon);font-weight:400}
+@media (max-width:820px){.oath .wrap{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="oath">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">The game</span>
+      <p class="mr" lang="mr">स्वराज्याची शपथ</p>
+    </div>
+    <div>
+      <p><strong>The Sahyadri, the 17th century.</strong> You are not the king. You are one of the Mavalas: a scout, an escort, a fighter from a hill village, sent where an army cannot go.</p>
+      <p>Each chapter is one recorded event, played through the eyes of someone who stood at its edge. The events are history. The people you play are ours, and the game says which is which.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pillars{padding:40px 0 84px}
+.pillars ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.pillars li{padding:30px 28px 6px 0;border-right:1px solid var(--line)}
+.pillars li+li{padding-left:28px}
+.pillars li:last-child{border-right:0}
+.pillars .mr{font:400 15px/1 var(--marathi);color:var(--torch);letter-spacing:.02em}
+.pillars h3{font-size:27px;line-height:1.2;margin:12px 0 12px}
+.pillars p{margin:0;color:var(--dim);font-size:17px}
+@media (max-width:820px){.pillars ol{grid-template-columns:1fr}.pillars li,.pillars li+li{padding:26px 0 22px;border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="pillars">
+  <div class="wrap">
+    <ol>
+      <li><span class="mr" lang="mr">गनिमी कावा</span><h3>Ganimi Kava is the mechanic</h3><p>Choose the ground, strike first, be gone before they recover. Scouting, ambush and escape count for more than standing and trading blows.</p></li>
+      <li><span class="mr" lang="mr">सह्याद्री</span><h3>The Sahyadri is the level</h3><p>Forts, ghats, fords and narrow passes. A patrol you cannot fight is a patrol you wait out from a thicket.</p></li>
+      <li><span class="mr" lang="mr">इतिहास</span><h3>Researched, with the sources shown</h3><p>Every named person, place and date traces to a source. Where tradition and record differ, the game tells you so.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.build{background:var(--stone);padding:84px 0}
+.build-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.build h2{font-size:clamp(32px,4.4vw,52px);line-height:1.1;margin-top:14px}
+.build .note{max-width:44ch;color:var(--dim);font-size:16px;margin:0}
+.film{position:relative;border:1px solid var(--line);background:#000}
+.film video{width:100%;height:auto;aspect-ratio:16/9}
+.stills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.stills figure{margin:0;border:1px solid var(--line)}
+.stills img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.stills figcaption{padding:12px 14px;font-size:15px;color:var(--dim)}
+@media (max-width:700px){.stills{grid-template-columns:1fr}}
+</style>
+<section class="build" id="build">
+  <div class="wrap">
+    <div class="build-head">
+      <div><span class="eyebrow">From the build, December 2026</span><h2>Work in progress, shown as it is</h2></div>
+      <p class="note">Captured in the game, not painted. One chapter is dressed so far. Soldiers, combat and the rest of the forts are still being built.</p>
+    </div>
+    <div class="film">
+      <video controls muted playsinline preload="metadata" poster="img/ford.jpg">
+        <source src="media/walkthrough.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="stills">
+      <figure><img src="img/ford.jpg" alt="The scout wades a ford at night toward firelight on the far bank."><figcaption>The ford. Water you wade through, not walk on.</figcaption></figure>
+      <figure><img src="img/approach.jpg" alt="The scout walks a moonlit road toward a fort gate flanked by two round bastions, torches at the door."><figcaption>The gate. Round bastions, leaf merlons, an iron-bound door.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.follow{padding:92px 0 70px}
+.follow .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+.follow h2{font-size:clamp(32px,4.4vw,52px);line-height:1.1;margin-top:14px}
+.follow p{color:var(--dim);max-width:46ch;margin:18px 0 0}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.links a{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .2s,color .2s}
+.links a:hover{padding-left:14px;color:var(--torch)}
+.links b{font:400 26px/1.1 var(--display)}
+.links span{color:var(--dim);font-size:16px;text-align:right}
+@media (max-width:820px){.follow .wrap{grid-template-columns:1fr;gap:30px}}
+</style>
+<section class="follow" id="follow">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Coming soon</span>
+      <h2>No date yet. Watch it get built.</h2>
+      <p>There is no release date and no store page, and we will not invent one. The devlog shows each week's work, including what went wrong. Planned for Windows PC.</p>
+    </div>
+    <ul class="links">
+      <li><a href="https://www.instagram.com/oathofswarajya/" rel="noopener"><b>Instagram</b><span>@oathofswarajya</span></a></li>
+      <li><a href="https://x.com/oathofswarajya" rel="noopener"><b>X</b><span>@oathofswarajya</span></a></li>
+      <li><a href="https://www.youtube.com/@OathOfSwarajya" rel="noopener"><b>YouTube</b><span>Devlog shorts</span></a></li>
+      <li><a href="https://www.reddit.com/r/oathofswarajya/" rel="noopener"><b>Reddit</b><span>r/oathofswarajya</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Oath of Swarajya. All footage is from a build in development.</span>
+    <span>oathofswarajya.com</span>
+  </div>
+</footer>
+
+</body>
+</html>
